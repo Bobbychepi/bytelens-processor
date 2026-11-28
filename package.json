@@ -1,0 +1,55 @@
+{
+  "name": "bytelens-processor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Quality-aware image optimization for Node.js",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --config vitest.config.ts",
+    "test:watch": "vitest --config vitest.config.ts",
+    "lint": "oxlint src/"
+  },
+  "dependencies": {
+    "sharp": "^0.35.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "oxlint": "^1.58.0",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bobbychepi/bytelens-processor.git"
+  },
+  "homepage": "https://github.com/Bobbychepi/bytelens-processor#readme",
+  "bugs": {
+    "url": "https://github.com/Bobbychepi/bytelens-processor/issues"
+  },
+  "keywords": [
+    "image-processing",
+    "image-compression",
+    "webp",
+    "sharp",
+    "ssim",
+    "image-optimization"
+  ],
+  "author": "Bobby Oratile Chepi"
+}
