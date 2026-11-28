@@ -1,4 +1,6 @@
-﻿# ByteLens Processor
+![ByteLens Processor](assets/brand/readme-banner.svg)
+
+# ByteLens Processor
 
 **Smaller images. Measured quality.**
 
